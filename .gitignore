@@ -1,0 +1,7 @@
+.env
+storage/jobs.db
+output/tailored_cvs/
+logs/
+__pycache__/
+*.pyc
+.venv/
